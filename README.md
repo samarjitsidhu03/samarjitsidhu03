@@ -1,6 +1,7 @@
 # 💫 About Me:
-Hi, I’m Samarjit Singh Sidhu, a Computer Science student passionate about building real-world tech solutions.<br>I work with C++, Python, DSA, and OOP, and enjoy solving problems through code.<br>My interests include backend development, NLP, and scalable system design.<br>Always eager to learn, collaborate, and grow as a software engineer 🚀
-
+Hi, I’m Samarjit Singh Sidhu, a Computer Science student passionate about building real-world tech solutions.<br>Aspiring Software Engineer with strong foundations in Data Structures, OOPs, DBMS, and problem-solving.<br>
+Seeking an opportunity to contribute technical and analytical skills in a growth-oriented organization and grow
+as an engineer.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samarjit-singh-sidhu-813090290/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:samarjitsidhu03@gmail.com) 
